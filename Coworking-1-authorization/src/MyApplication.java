@@ -38,7 +38,7 @@ public class MyApplication {
                     break;
 
                 case 3:
-                    userRepo.showAllBookings();
+                    userRepo.showAllBookingsFullInfo();
                     break;
 
                 default:
